@@ -31,7 +31,7 @@ const Report = () => {
     navigator.clipboard.writeText(window.location.href);
     alert('Link copied to clipboard!');
   };
-
+  if (!data && !loading && !error) return null;
   if (loading) return (
     <div style={styles.center}>
       <div style={styles.loader}>⏳ Analyzing GitHub profile...</div>
